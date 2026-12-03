@@ -9,7 +9,7 @@ O MercadoAberto é uma versão modificada do [OpenStock](https://github.com/Open
 
 ## O que tem
 
-- **Brasil:** 51 ações da B3 em seis setores, com Ibovespa, IFIX, Small Caps e IDIV, mapa de calor por valor de mercado e manchetes de oito portais brasileiros.
+- **Brasil:** 106 ações da B3 em nove setores, cada uma com página própria,, com Ibovespa, IFIX, Small Caps e IDIV, mapa de calor por valor de mercado e manchetes de oito portais brasileiros.
 - **Indicadores na tabela:** DY, P/L, P/VP, ROE, ROCE, EV/EBITDA, margem líquida, dívida líquida/EBITDA, crescimento do lucro, payout e liquidez diária, com ordenação por um ou mais critérios e visões prontas (Resumo, Preço, Rentabilidade, Dívida e liquidez, Minha visão).
 - **Commodities:** 30 contratos futuros em cinco grupos (energia, metais, grãos, outros agrícolas e pecuária), com a unidade de cada preço.
 - **Câmbio:** real contra dólar, euro, libra, iene, franco suíço, yuan e peso argentino, além dos principais pares internacionais e das notícias brasileiras sobre o tema.
